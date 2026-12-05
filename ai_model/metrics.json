@@ -1,0 +1,8 @@
+{
+  "dataset_samples": 500,
+  "high_risk_ratio": 0.06,
+  "caution_ratio": 0.31,
+  "safe_ratio": 0.63,
+  "mean_risk_score": 32.56,
+  "status": "Model calibrated successfully on sample data"
+}

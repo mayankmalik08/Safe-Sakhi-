@@ -1,0 +1,6 @@
+{
+  "name": "SafeSakhi – AI-Based Women Safety System",
+  "description": "Predict Risk • Detect Distress • Respond Instantly. AI-based women safety platform with risk prediction, distress detection, instant SOS, safe route navigation, and community network.",
+  "requestFramePermissions": ["geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
